@@ -1,4 +1,4 @@
-name = "my-blog-cdn-gateway"
+name = "Qing's Blog CDN"
 main = "worker.js"
 compatibility_date = "2026-12-23"
 
