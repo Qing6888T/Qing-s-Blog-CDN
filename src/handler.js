@@ -1,16 +1,19 @@
 const DEFAULTS = {
   URLS: [
-    "https://blog.example.com#主线路",
-    "https://cdn1.example.com#备用线路 1",
-    "https://cdn2.example.com#备用线路 2"
+    'https://blog2.qhub.de5.net#de5.net',
+		'https://blog2.ghub.eu.cc#eu.cc',
+		'https://blog2.qhub.cc.cd#cc.cd',
+		'https://blog2.qhub.ccwu.cc#ccwu.cc',
+		'https://blog2.qhub.indevs.in#indevs.in',
+		'https://blog22.youxiu688.dpdns.org#dpdns.org'
   ],
   NAME: "My Blog",
   TITLE: "BlogCDN 智能路由",
-  ICO: "",
-  PNG: "",
-  IMG: "",
+  ICO: "https://img.qhub.de5.net/file/1787650682905_666.webp",
+  PNG: "https://img.qhub.de5.net/file/1787650682905_666.webp",
+  IMG: "https://img.qhub.de5.net/file/1787650690458_桌面.webp",
   BEIAN: 'Powered by <a href="https://github.com/cmliu/Blog-CDN-Gateway" target="_blank" rel="noopener noreferrer">Blog-CDN-Gateway</a>',
-  JUMP_DELAY: 600,
+  JUMP_DELAY: 3000,
   TEST_COUNT: 3,
   TEST_TIMEOUT: 3500,
   RECHECK_TIMEOUT: 2500
