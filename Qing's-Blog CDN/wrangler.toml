@@ -1,6 +1,0 @@
-name = "my-blog-cdn-gateway"
-main = "worker.js"
-compatibility_date = "2026-12-23"
-
-[observability]
-enabled = true
